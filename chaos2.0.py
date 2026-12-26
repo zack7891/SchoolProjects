@@ -11,5 +11,6 @@ def main():
         x = 2.0 * x * (1 - x)
         #Prints 'x' output
         print (x)
+main()
 #To prevent premature closing
 input("Press Enter to Close")

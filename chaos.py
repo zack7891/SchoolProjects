@@ -4,6 +4,7 @@ def main():
     for i in range(10):
         x = 2.0 * x * (1 - x)
         print (x)
+main()
 #To prevent premature closing
 input("Press Enter to Close")
 #The diffence in this program versus the first seems to be the lack of randominess it can output.

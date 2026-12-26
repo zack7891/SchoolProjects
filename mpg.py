@@ -17,12 +17,12 @@ def start_program():
         while moredata[0] == "y":
             x = (input("How many miles did you drive?"))
             y = (input("How many gallons of gas did you use?"))
-            total = Odometer + x
+            total = float(Odometer) + float(x)
             mpg = int(float(total) / float(y))
             legCount = legCount + 1
             moredata = input("Do you have more informatio to enter (yes or no)? ")
             print("\n The total MPG for this trip is", legCount * mpg,"MPG")
-       
+
 start_program()
 '''
 def main():

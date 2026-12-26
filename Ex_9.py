@@ -23,7 +23,7 @@ def main():
 
     #Formulas to calculate the area and perimeter
     length = abs(p1.x -p2.x)
-    width  = abs(p1.x- p2.x)
+    width  = abs(p1.y - p2.y)
     area = length * width
     perimeter = 2 * (length + width)
 
