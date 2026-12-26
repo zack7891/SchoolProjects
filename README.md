@@ -13,7 +13,7 @@ echo 30 | python3 A9.py              # lists the primes below the number entered
 python3 Part_B.py                    # prints 119 (letter values of "Zachary Baker")
 python3 RandomNumber.py              # prints 50 random numbers from 1 to 99
 printf 'hello  big world\n\n' | python3 Word_Count.py   # prints 3 words
-printf 'No\n1000\n250\n10\nno\n' | python3 mpg.py     # one trip: prints 125 MPG
+printf 'no\n1000\n1150\n5\nyes\n1300\n6\nno\n' | python3 mpg.py   # two legs: 30.0 and 25.0 MPG, trip 27.3 MPG
 printf '0.2\n\n' | python3 chaos.py                   # 10 iterations of the logistic map
 printf '5\n0.2\n\n' | python3 chaos2.0.py             # 5 iterations of the logistic map
 ```
@@ -33,5 +33,5 @@ python3 Ex_9.py             # click two corners of a rectangle; prints perimeter
 ## Notes
 
 - Verified: every console program above ran with the sample input shown. The graphics programs were run under Xvfb with scripted mouse clicks in place of real clicks.
-- `mpg.py` uses the formula `(starting odometer + miles) / gallons`. That is not miles per gallon, so the output is not a real MPG figure. Check the formula against the assignment.
+- `mpg.py` takes the odometer reading at the end of each leg and the gallons used, and prints MPG per leg and for the whole trip. In file mode, line 1 is the starting odometer and each later line is `odometer gallons`.
 - `__pycache__/graphics.cpython-36.pyc` is a bytecode cache that was committed earlier. It can be removed from the repository.
